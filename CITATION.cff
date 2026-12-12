@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this conceptual framework, please cite the metadata below."
+title: "Fibonacci-Algebra: Carrollian Reflections on Cyclic Symmetry"
+type: software
+authors:
+  - alias: "ma555ter"
+repository-code: "https://github.com/ma555ter/Fibonacci-Algebra"
+url: "https://github.com/ma555ter/Fibonacci-Algebra"
+abstract: >-
+  A preliminary philosophical and symbolic note on non-orientable paths,
+  mirrored progressions, and recursive timekeeping inspired by Lewis Carroll's
+  Looking-Glass logic and combinatorial chess. Formal definitions remain
+  withheld prior to release.
+keywords:
+  - carrollian-logic
+  - looking-glass-symmetry
+  - non-orientable-manifolds
+  - symbolic-dynamics
+license: MIT
+version: 0.1.0-prologue
+date-released: "2026-12-12"
