@@ -5,7 +5,7 @@ type: software
 authors:
   - alias: "ma555ter"
 repository-code: "https://github.com/ma555ter/Fibonacci-Algebra"
-url: "https://github.com/ma555ter/Fibonacci-Algebra"
+url: "https://euler-kernel.com"
 abstract: >-
   A preliminary philosophical and symbolic note on non-orientable paths,
   mirrored progressions, and recursive timekeeping inspired by Lewis Carroll's
